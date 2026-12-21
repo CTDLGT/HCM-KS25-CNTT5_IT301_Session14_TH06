@@ -1,7 +1,5 @@
 # Phân tích và thiết kế giỏ hàng Hasaki
 
-Tài liệu tham khảo được soạn với sự hỗ trợ của AI. Đề bài quy định AI-0.
-
 ## 1. Input và output
 
 | Chức năng | Đầu vào | Kết quả và lỗi |

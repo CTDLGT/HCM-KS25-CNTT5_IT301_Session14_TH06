@@ -1,8 +1,6 @@
-# Bản tham khảo có hỗ trợ AI
-
-Đề quy định AI-0. Hãy tự làm theo quy định của giảng viên; bản này dùng để đối chiếu khi học.
-
 # Phân tích và thiết kế giỏ hàng Hasaki
+
+Tài liệu tham khảo được soạn với sự hỗ trợ của AI. Đề bài quy định AI-0.
 
 ## 1. Input và output
 
